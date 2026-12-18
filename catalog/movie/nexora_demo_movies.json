@@ -1,0 +1,10 @@
+{
+  "metas": [
+    {
+      "id": "nexora_demo_movie",
+      "type": "movie",
+      "name": "Nexora · Prueba MP4",
+      "description": "Clip original sintético de 4 segundos para comprobar reproducción."
+    }
+  ]
+}

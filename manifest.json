@@ -1,0 +1,44 @@
+{
+  "id": "org.nexora.media.demo",
+  "version": "0.1.0",
+  "name": "Nexora (prueba estática)",
+  "description": "Demostración técnica con material sintético original. No incluye el catálogo comercial.",
+  "resources": [
+    "catalog",
+    "meta",
+    "stream",
+    "subtitles"
+  ],
+  "types": [
+    "movie",
+    "series",
+    "tv"
+  ],
+  "idPrefixes": [
+    "nexora_demo_"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "nexora_demo_movies",
+      "name": "Nexora · Películas",
+      "extra": []
+    },
+    {
+      "type": "series",
+      "id": "nexora_demo_series_catalog",
+      "name": "Nexora · Series",
+      "extra": []
+    },
+    {
+      "type": "tv",
+      "id": "nexora_demo_channels",
+      "name": "Nexora · TV de prueba",
+      "extra": []
+    }
+  ],
+  "behaviorHints": {
+    "configurable": false,
+    "p2pNotSupported": true
+  }
+}

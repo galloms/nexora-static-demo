@@ -1,0 +1,16 @@
+{
+  "streams": [
+    {
+      "name": "Nexora demo",
+      "title": "MP4 sintético · 4 s",
+      "url": "https://galloms.github.io/nexora-static-demo/media/demo.mp4",
+      "subtitles": [
+        {
+          "id": "nexora_demo_es",
+          "lang": "spa",
+          "url": "https://galloms.github.io/nexora-static-demo/media/demo.vtt"
+        }
+      ]
+    }
+  ]
+}

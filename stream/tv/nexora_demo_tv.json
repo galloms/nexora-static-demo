@@ -1,0 +1,16 @@
+{
+  "streams": [
+    {
+      "name": "Nexora demo",
+      "title": "HLS sintético · pregrabado",
+      "url": "https://galloms.github.io/nexora-static-demo/media/demo.m3u8",
+      "subtitles": [
+        {
+          "id": "nexora_demo_es",
+          "lang": "spa",
+          "url": "https://galloms.github.io/nexora-static-demo/media/demo.vtt"
+        }
+      ]
+    }
+  ]
+}

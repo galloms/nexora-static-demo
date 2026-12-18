@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "id": "nexora_demo_series",
+    "type": "series",
+    "name": "Nexora · Prueba de episodios",
+    "description": "Serie ficticia de una temporada para verificar los metadatos.",
+    "videos": [
+      {
+        "id": "nexora_demo_episode_1",
+        "title": "Episodio de prueba",
+        "season": 1,
+        "episode": 1
+      }
+    ]
+  }
+}
